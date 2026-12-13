@@ -1,0 +1,51 @@
+id,title,artist,release_year,genre,format
+1,Abbey Road,The Beatles,1969,Rock,Vinyl
+2,Thriller,Michael Jackson,1982,Pop,Vinyl
+3,The Dark Side of the Moon,Pink Floyd,1973,Progressive Rock,Vinyl
+4,Rumours,Fleetwood Mac,1977,Soft Rock,Vinyl
+5,Back in Black,AC/DC,1980,Hard Rock,CD
+6,Kind of Blue,Miles Davis,1959,Jazz,Vinyl
+7,Nevermind,Nirvana,1991,Grunge,CD
+8,OK Computer,Radiohead,1997,Alternative Rock,CD
+9,Purple Rain,Prince,1984,Pop Rock,Vinyl
+10,Hotel California,Eagles,1976,Rock,Vinyl
+11,Led Zeppelin IV,Led Zeppelin,1971,Hard Rock,Vinyl
+12,What's Going On,Marvin Gaye,1971,Soul,Vinyl
+13,The Miseducation of Lauryn Hill,Lauryn Hill,1998,Neo Soul,CD
+14,Random Access Memories,Daft Punk,2013,Electronic,Vinyl
+15,"good kid, m.A.A.d city",Kendrick Lamar,2012,Hip Hop,Digital
+16,21,Adele,2011,Pop,CD
+17,Born to Run,Bruce Springsteen,1975,Rock,Vinyl
+18,Songs in the Key of Life,Stevie Wonder,1976,Soul,Vinyl
+19,Illmatic,Nas,1994,Hip Hop,CD
+20,Blue,Joni Mitchell,1971,Folk,Vinyl
+21,The Joshua Tree,U2,1987,Rock,CD
+22,A Love Supreme,John Coltrane,1965,Jazz,Vinyl
+23,Pet Sounds,The Beach Boys,1966,Baroque Pop,Vinyl
+24,1989,Taylor Swift,2014,Pop,Digital
+25,The Marshall Mathers LP,Eminem,2000,Hip Hop,CD
+26,London Calling,The Clash,1979,Punk Rock,Vinyl
+27,Discovery,Daft Punk,2001,House,CD
+28,Blonde,Frank Ocean,2016,R&B,Digital
+29,To Pimp a Butterfly,Kendrick Lamar,2015,Hip Hop,Vinyl
+30,Master of Puppets,Metallica,1986,Thrash Metal,CD
+31,Lemonade,Beyonce,2016,R&B,Digital
+32,The Chronic,Dr. Dre,1992,Hip Hop,CD
+33,Graceland,Paul Simon,1986,Worldbeat,Vinyl
+34,Tapestry,Carole King,1971,Soft Rock,Vinyl
+35,AM,Arctic Monkeys,2013,Indie Rock,Vinyl
+36,Currents,Tame Impala,2015,Psychedelic Pop,Vinyl
+37,Ten,Pearl Jam,1991,Grunge,CD
+38,In Rainbows,Radiohead,2007,Alternative Rock,Digital
+39,Legend,Bob Marley and the Wailers,1984,Reggae,Vinyl
+40,Off the Wall,Michael Jackson,1979,Disco,Vinyl
+41,The Velvet Underground & Nico,The Velvet Underground,1967,Art Rock,Vinyl
+42,Enter the Wu-Tang (36 Chambers),Wu-Tang Clan,1993,Hip Hop,CD
+43,Sublime,Sublime,1996,Ska Punk,CD
+44,After Hours,The Weeknd,2020,Synth-Pop,Digital
+45,Melodrama,Lorde,2017,Electropop,Digital
+46,Exile on Main St.,The Rolling Stones,1972,Rock,Vinyl
+47,Appetite for Destruction,Guns N' Roses,1987,Hard Rock,CD
+48,Channel Orange,Frank Ocean,2012,R&B,Digital
+49,Automatic for the People,R.E.M.,1992,Alternative Rock,CD
+50,Time Out,The Dave Brubeck Quartet,1959,Jazz,Vinyl
